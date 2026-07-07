@@ -1,0 +1,58 @@
+export const products = [
+  {
+    id: 1,
+    name: "Auriculares Inalámbricos Pro",
+    category: "Audio",
+    price: 129.99,
+    rating: 4.8,
+    image: "/products/headphones.png",
+    description: "Cancelación de ruido activa y hasta 30 horas de batería.",
+  },
+  {
+    id: 2,
+    name: "Smartwatch Series 5",
+    category: "Wearables",
+    price: 199.0,
+    rating: 4.6,
+    image: "/products/watch.png",
+    description: "Monitoreo de salud, GPS y notificaciones inteligentes.",
+  },
+  {
+    id: 3,
+    name: "Mochila Urbana Minimal",
+    category: "Accesorios",
+    price: 74.5,
+    rating: 4.7,
+    image: "/products/backpack.png",
+    description: "Diseño resistente al agua con compartimento para laptop.",
+  },
+  {
+    id: 4,
+    name: "Zapatillas Running Air",
+    category: "Deporte",
+    price: 89.99,
+    rating: 4.5,
+    image: "/products/sneakers.png",
+    description: "Amortiguación ligera para tus entrenamientos diarios.",
+  },
+  {
+    id: 5,
+    name: "Cámara Mirrorless Retro",
+    category: "Fotografía",
+    price: 649.0,
+    rating: 4.9,
+    image: "/products/camera.png",
+    description: "Sensor de alta resolución con estilo clásico atemporal.",
+  },
+  {
+    id: 6,
+    name: "Teclado Mecánico Compacto",
+    category: "Periféricos",
+    price: 109.0,
+    rating: 4.7,
+    image: "/products/keyboard.png",
+    description: "Switches táctiles y formato 65% para máxima productividad.",
+  },
+]
+
+export const categories = ["Todos", ...new Set(products.map((p) => p.category))]

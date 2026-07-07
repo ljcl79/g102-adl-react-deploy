@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: oklch(0.99 0.005 106);
+  --color-foreground: oklch(0.22 0.02 260);
+
+  --color-card: oklch(1 0 0);
+  --color-card-foreground: oklch(0.22 0.02 260);
+
+  --color-muted: oklch(0.96 0.008 106);
+  --color-muted-foreground: oklch(0.52 0.02 260);
+
+  --color-border: oklch(0.91 0.01 106);
+
+  --color-primary: oklch(0.52 0.13 175);
+  --color-primary-foreground: oklch(0.99 0.005 106);
+
+  --color-accent: oklch(0.78 0.14 75);
+  --color-accent-foreground: oklch(0.28 0.05 75);
+
+  --color-destructive: oklch(0.58 0.19 27);
+  --color-destructive-foreground: oklch(0.99 0.005 106);
+
+  --radius: 0.75rem;
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
